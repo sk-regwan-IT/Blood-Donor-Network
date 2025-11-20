@@ -1,0 +1,234 @@
+[
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/font-v26_varela.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/font-v26/varela.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_details_donor_requester.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/details_donor_requester.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_baseline_invert_colors_24.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_baseline_invert_colors_24.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable-v24_red_to_white.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable-v24/red_to_white.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_display_donors.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_display_donors.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_om.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/om.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_am.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/am.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_gradiant2.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/gradiant2.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_white_to_red.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/white_to_red.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_logo.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/logo.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/menu_donors_menu.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/menu/donors_menu.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_login_screen.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_login_screen.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_square_border.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/square_border.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_gradiant6.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/gradiant6.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_dispaly_requests.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_dispaly_requests.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_baseline_email_24.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_baseline_email_24.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_background.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/background.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_gradiant3.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/gradiant3.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_register_i_i_i.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_register_i_i_i.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_op.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/op.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_baseline_share_24.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_baseline_share_24.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_share.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/share.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_bm.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/bm.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_person.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/person.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_call.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/call.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/menu_context_menu.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/menu/context_menu.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/font_varela.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/font/varela.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_blood_drop.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/blood_drop.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_register_i_i.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_register_i_i.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_gradiant4.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/gradiant4.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_abp.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/abp.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ap.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ap.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_verification.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/verification.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_baseline_call_24.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_baseline_call_24.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_gradiantimage.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/gradiantimage.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_main.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_background2.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/background2.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_bp.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/bp.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_baseline_vpn_key_24.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_baseline_vpn_key_24.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_gradiant5.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/gradiant5.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_abm.png.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/abm.png"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/layout_activity_register_i.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/layout/activity_register_i.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/drawable_ic_baseline_more_vert_24.xml.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/drawable/ic_baseline_more_vert_24.xml"
+    },
+    {
+        "merged": "/Users/amanbind/Desktop/bloodbank-main/app/build/intermediates/res/merged/debug/font_varela_round.ttf.flat",
+        "source": "/Users/amanbind/Desktop/bloodbank-main/app/src/main/res/font/varela_round.ttf"
+    }
+]

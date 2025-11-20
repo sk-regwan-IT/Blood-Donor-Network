@@ -1,0 +1,229 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.projectgurukul.bloodbank"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+8-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="30" />
+9-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:5:5-67
+11-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:6:5-79
+12-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.READ_SMS" />
+13-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:7:5-67
+13-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:7:22-64
+14
+15    <application
+15-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:9:5-31:19
+16        android:allowBackup="true"
+16-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:10:9-35
+17        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+17-->[androidx.core:core:1.3.1] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/a62804a47368eb7ab7c7a621c89cad6f/core-1.3.1/AndroidManifest.xml:24:18-86
+18        android:debuggable="true"
+19        android:extractNativeLibs="false"
+20        android:icon="@mipmap/ic_launcher"
+20-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:11:9-43
+21        android:label="@string/app_name"
+21-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:12:9-41
+22        android:roundIcon="@mipmap/ic_launcher_round"
+22-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:13:9-54
+23        android:supportsRtl="true"
+23-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:14:9-35
+24        android:testOnly="true"
+25        android:theme="@style/Theme.BloodBank" >
+25-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:15:9-47
+26        <activity android:name="com.projectgurukul.bloodbank.DisplayDonorsActivity" />
+26-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:16:9-96
+26-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:16:19-84
+27        <activity android:name="com.projectgurukul.bloodbank.DispalyRequestsActivity" />
+27-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:17:9-89
+27-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:17:19-86
+28        <activity android:name="com.projectgurukul.bloodbank.RegisterIIIActivity" />
+28-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:18:9-85
+28-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:18:19-82
+29        <activity android:name="com.projectgurukul.bloodbank.RegisterIIActivity" />
+29-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:19:9-84
+29-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:19:19-81
+30        <activity android:name="com.projectgurukul.bloodbank.RegisterIActivity" />
+30-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:20:9-83
+30-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:20:19-80
+31        <activity android:name="com.projectgurukul.bloodbank.LoginScreenActivity" />
+31-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:21:9-85
+31-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:21:19-82
+32        <activity
+32-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:22:9-30:20
+33            android:name="com.projectgurukul.bloodbank.SplashScreen"
+33-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:23:13-69
+34            android:theme="@style/Theme.BloodBankNoStatusBar" >
+34-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:24:13-62
+35            <intent-filter>
+35-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:25:13-29:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:26:17-69
+36-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:26:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:28:17-77
+38-->/Users/amanbind/Desktop/bloodbank-main/app/src/main/AndroidManifest.xml:28:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:27:9-44:20
+42            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+42-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:28:13-80
+43            android:excludeFromRecents="true"
+43-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:29:13-46
+44            android:exported="true"
+44-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:30:13-36
+45            android:launchMode="singleTask"
+45-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:31:13-44
+46            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+46-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:32:13-72
+47            <intent-filter>
+47-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:33:13-43:29
+48                <action android:name="android.intent.action.VIEW" />
+48-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:34:17-69
+48-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:34:25-66
+49
+50                <category android:name="android.intent.category.DEFAULT" />
+50-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:36:17-76
+50-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:36:27-73
+51                <category android:name="android.intent.category.BROWSABLE" />
+51-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:37:17-78
+51-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:37:27-75
+52
+53                <data
+53-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:39:17-42:51
+54                    android:host="firebase.auth"
+54-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:40:21-49
+55                    android:path="/"
+55-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:41:21-37
+56                    android:scheme="genericidp" />
+56-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:42:21-48
+57            </intent-filter>
+58        </activity>
+59        <activity
+59-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:45:9-62:20
+60            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+60-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:46:13-79
+61            android:excludeFromRecents="true"
+61-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:47:13-46
+62            android:exported="true"
+62-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:48:13-36
+63            android:launchMode="singleTask"
+63-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:49:13-44
+64            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+64-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:50:13-72
+65            <intent-filter>
+65-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:51:13-61:29
+66                <action android:name="android.intent.action.VIEW" />
+66-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:34:17-69
+66-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:34:25-66
+67
+68                <category android:name="android.intent.category.DEFAULT" />
+68-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:36:17-76
+68-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:36:27-73
+69                <category android:name="android.intent.category.BROWSABLE" />
+69-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:37:17-78
+69-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:37:27-75
+70
+71                <data
+71-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:39:17-42:51
+72                    android:host="firebase.auth"
+72-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:40:21-49
+73                    android:path="/"
+73-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:41:21-37
+74                    android:scheme="recaptcha" />
+74-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:42:21-48
+75            </intent-filter>
+76        </activity>
+77
+78        <service
+78-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:64:9-73:19
+79            android:name="com.google.firebase.auth.api.fallback.service.FirebaseAuthFallbackService"
+79-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:65:13-101
+80            android:enabled="true"
+80-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:66:13-35
+81            android:exported="false" >
+81-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:67:13-37
+82            <intent-filter>
+82-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:68:13-72:29
+83                <action android:name="com.google.firebase.auth.api.gms.service.START" />
+83-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:69:17-89
+83-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:69:25-86
+84
+85                <category android:name="android.intent.category.DEFAULT" />
+85-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:36:17-76
+85-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:36:27-73
+86            </intent-filter>
+87        </service>
+88        <service
+88-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:74:9-80:19
+89            android:name="com.google.firebase.components.ComponentDiscoveryService"
+89-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:75:13-84
+90            android:directBootAware="true"
+90-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:35:13-43
+91            android:exported="false" >
+91-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:76:13-37
+92            <meta-data
+92-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:77:13-79:85
+93                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+93-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:78:17-109
+94                android:value="com.google.firebase.components.ComponentRegistrar" />
+94-->[com.google.firebase:firebase-auth:20.0.4] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/6c4b3c7e65964519daaa331846add3ba/jetified-firebase-auth-20.0.4/AndroidManifest.xml:79:17-82
+95            <meta-data
+95-->[com.google.firebase:firebase-database:19.7.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/b65de98a6a75747d3905ae8d0be751fa/jetified-firebase-database-19.7.0/AndroidManifest.xml:32:13-34:85
+96                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+96-->[com.google.firebase:firebase-database:19.7.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/b65de98a6a75747d3905ae8d0be751fa/jetified-firebase-database-19.7.0/AndroidManifest.xml:33:17-109
+97                android:value="com.google.firebase.components.ComponentRegistrar" />
+97-->[com.google.firebase:firebase-database:19.7.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/b65de98a6a75747d3905ae8d0be751fa/jetified-firebase-database-19.7.0/AndroidManifest.xml:34:17-82
+98            <!--
+99                This registrar is not defined in the dynamic-module-support sdk itself to allow non-firebase
+100                clients to use it as well, by defining this registrar in their own core/common library.
+101            -->
+102            <meta-data
+102-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:43:13-45:85
+103                android:name="com.google.firebase.components:com.google.firebase.dynamicloading.DynamicLoadingRegistrar"
+103-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:44:17-121
+104                android:value="com.google.firebase.components.ComponentRegistrar" />
+104-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:45:17-82
+105        </service>
+106
+107        <activity
+107-->[com.google.android.gms:play-services-base:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/0b51e261c3d6b16a7e1190585a252a55/jetified-play-services-base-17.1.0/AndroidManifest.xml:23:9-26:75
+108            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+108-->[com.google.android.gms:play-services-base:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/0b51e261c3d6b16a7e1190585a252a55/jetified-play-services-base-17.1.0/AndroidManifest.xml:24:13-79
+109            android:exported="false"
+109-->[com.google.android.gms:play-services-base:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/0b51e261c3d6b16a7e1190585a252a55/jetified-play-services-base-17.1.0/AndroidManifest.xml:25:13-37
+110            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+110-->[com.google.android.gms:play-services-base:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/0b51e261c3d6b16a7e1190585a252a55/jetified-play-services-base-17.1.0/AndroidManifest.xml:26:13-72
+111
+112        <provider
+112-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:26:9-31:39
+113            android:name="com.google.firebase.provider.FirebaseInitProvider"
+113-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:27:13-77
+114            android:authorities="com.projectgurukul.bloodbank.firebaseinitprovider"
+114-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:28:13-72
+115            android:directBootAware="true"
+115-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:29:13-43
+116            android:exported="false"
+116-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:30:13-37
+117            android:initOrder="100" />
+117-->[com.google.firebase:firebase-common:19.5.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/7972834fc9a3de8dd20c85e62bfc7997/jetified-firebase-common-19.5.0/AndroidManifest.xml:31:13-36
+118
+119        <meta-data
+119-->[com.google.android.gms:play-services-basement:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/2b74b7784ad266e14b3b582f0d068e63/jetified-play-services-basement-17.1.0/AndroidManifest.xml:23:9-25:69
+120            android:name="com.google.android.gms.version"
+120-->[com.google.android.gms:play-services-basement:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/2b74b7784ad266e14b3b582f0d068e63/jetified-play-services-basement-17.1.0/AndroidManifest.xml:24:13-58
+121            android:value="@integer/google_play_services_version" />
+121-->[com.google.android.gms:play-services-basement:17.1.0] /Users/amanbind/.gradle/caches/transforms-2/files-2.1/2b74b7784ad266e14b3b582f0d068e63/jetified-play-services-basement-17.1.0/AndroidManifest.xml:25:13-66
+122    </application>
+123
+124</manifest>
